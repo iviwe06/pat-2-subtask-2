@@ -1,8 +1,10 @@
 # pat-2-subtask-2
 #include<iostream>
+#include<string>
 #include<cctype>
 #include<map>
 
+using namespace std;
 // Function to convert a character to Morse code
 string charToMorse(char c) {
 static const map<char, string> morseCodeMap = {
