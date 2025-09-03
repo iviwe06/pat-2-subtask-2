@@ -22,6 +22,7 @@ if (it != morseCodeMap.end()) {
 return it->second;
 }
 return ""; // Return empty string for non-alphabetic characters
+//Function to convert Morse code string to visual representation with dots and dashes
 }
 
 string morseToVisual(const string& morse) {
