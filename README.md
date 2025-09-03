@@ -15,7 +15,7 @@ static const map<char, string> morseCodeMap = {
 {'U', "..-"}, {'V', "...-"}, {'W', ".--"}, {'X', "-..-"}, {'Y', "-.--"},
 {'Z', "--.."}
 };
-
+auto it = morseCodeMap.find(c);
 c = toupper(c);
 auto it = morseCodeMap.find(c);
 if (it != morseCodeMap.end()) {
